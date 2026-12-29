@@ -1,0 +1,1 @@
+# pharma-pack-scanner-privacy
